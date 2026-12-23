@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chat với cửa hàng</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body data-role="user">
+    <div class="chat-container">
+      <div class="chat-header">
+        <a
+          class="chat-back"
+          href="http://127.0.0.1:5501/khachHang/main_scren2.html"
+          aria-label="Quay lại trang mua hàng"
+          title="Tiếp tục mua hàng"
+        >
+          ‹
+        </a>
+        <span>Chat Chủ Shop Hoa</span>
+        <span class="chat-header-status" title="Đang hoạt động"></span>
+      </div>
+
+      <ul id="messages"></ul>
+      <div id="chat-status" class="chat-status" hidden></div>
+      <form id="chat-form" class="chat-input">
+        <input
+          id="msg"
+          autocomplete="off"
+          maxlength="1000"
+          required
+          placeholder="Nhập tin nhắn..."
+        />
+        <button type="submit">Gửi</button>
+      </form>
+    </div>
+    <script src="chat.js"></script>
+  </body>
+</html>

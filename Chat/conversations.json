@@ -1,0 +1,78 @@
+{
+  "customer:khách_fv7yi": [
+    {
+      "msg": "hi",
+      "role": "user",
+      "name": "Khách_FV7YI",
+      "customerName": "Khách_FV7YI",
+      "senderId": "wE1xzxtxqRRzuGTiAAAB",
+      "time": "2026-12-21T14:28:57.638Z"
+    },
+    {
+      "msg": "hi",
+      "role": "admin",
+      "name": "Quản trị",
+      "customerName": "Khách_FV7YI",
+      "senderId": "BrVgY8IhTUoBOG8LAAAD",
+      "time": "2026-12-21T14:29:23.637Z"
+    },
+    {
+      "msg": "hi",
+      "role": "admin",
+      "name": "Quản trị",
+      "customerName": "Khách_FV7YI",
+      "senderId": "BrVgY8IhTUoBOG8LAAAD",
+      "time": "2026-12-21T14:29:27.509Z"
+    },
+    {
+      "msg": "hi",
+      "role": "user",
+      "name": "Khách_FV7YI",
+      "customerName": "Khách_FV7YI",
+      "senderId": "MUvC-iH5MdwTkusSAAAB",
+      "time": "2026-12-21T14:31:32.210Z"
+    },
+    {
+      "msg": "hi",
+      "role": "admin",
+      "name": "Quản trị",
+      "customerName": "Khách_FV7YI",
+      "senderId": "PGAD6Mfv7OtHWTwiAAAJ",
+      "time": "2026-12-21T14:35:10.234Z"
+    }
+  ],
+  "customer:admin": [
+    {
+      "msg": "hi",
+      "role": "user",
+      "name": "admin",
+      "customerName": "admin",
+      "senderId": "ByA4cNgtsUMtaUP9AAAF",
+      "time": "2026-12-21T14:29:38.340Z"
+    },
+    {
+      "msg": "hi",
+      "role": "admin",
+      "name": "Quản trị",
+      "customerName": "admin",
+      "senderId": "KjkV6L6n7T__QnBgAAAH",
+      "time": "2026-12-21T14:29:46.194Z"
+    },
+    {
+      "msg": "hhh",
+      "role": "user",
+      "name": "admin",
+      "customerName": "admin",
+      "senderId": "z2y5q7d8kq4DZi-vAAAL",
+      "time": "2026-12-21T14:35:19.559Z"
+    },
+    {
+      "msg": "ok",
+      "role": "admin",
+      "name": "Quản trị",
+      "customerName": "admin",
+      "senderId": "3BruFJNLeSwBKVqXAAAN",
+      "time": "2026-12-21T14:35:27.199Z"
+    }
+  ]
+}

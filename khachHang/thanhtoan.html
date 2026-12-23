@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Thanh toán đơn hàng</title>
+    <link rel="stylesheet" href="../CSS/screen1.css" />
+    <link rel="stylesheet" href="../CSS/screen2.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+        background-color: #f4f4f4;
+      }
+      h2 {
+        color: #333;
+        text-align: center;
+      }
+      .section {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 8px;
+        text-align: center;
+      }
+      th {
+        background-color: #eee;
+      }
+      .tong-tien {
+        font-weight: bold;
+        font-size: 18px;
+        color: #d9534f;
+        text-align: right;
+        margin-top: 10px;
+      }
+      .qr {
+        text-align: center;
+        margin-top: 20px;
+      }
+      .qr img {
+        width: 280px;
+        height: 280px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
+      button {
+        display: block;
+        margin: 25px auto;
+        padding: 12px 30px;
+        background-color: #28a745;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      button:hover {
+        background-color: #218838;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <div style="background-color: white">
+        <div class="head1">
+          <div style="width: 50%" class="a">
+            <a href="main_screen1.html"
+              >Tiệm hoa Xuân Thành - Uy tín - Chuyên nghiệp - Phục vụ 24/7</a
+            >
+          </div>
+          <div style="width: 10%"></div>
+          <div style="width: 30%" class="head1 hide-on-mobile">
+            <div>
+              <div class="menu-login">
+                <div class="menu-button">Tài khoản</div>
+                <ul class="dropdown">
+                  <li><a href="doiMK.html">Đổi mật khẩu</a></li>
+                  <li><a href="Login.html">Đăng xuất</a></li>
+                </ul>
+              </div>
+            </div>
+            <div>Sản phẩm</div>
+            <div><a href="../admin/html/mainPage.html">Hệ thống cửa hàng</a></div>
+          </div>
+        </div>
+        <div class="head2" style="background-color: white">
+          <div>
+            <img src="../anh/shopXuanThanh.png" alt="" />
+          </div>
+          <div class="search-box" style="margin-top: 15px">
+            <input type="text" placeholder="Tìm kiếm sản phẩm..." />
+          </div>
+          <div style="width: 20px"></div>
+          <div class="DienThoai">
+            <div><img src="../anh/dienthoai.png" alt="" /></div>
+            <div>
+              <p>Gọi Điện</p>
+              <p style="margin-top: -7px">092.3355.800</p>
+            </div>
+          </div>
+          <div class="DienThoai">
+            <div><img src="../anh/dienthoai.png" alt="" /></div>
+            <div>
+              <p>Liên hệ zalo</p>
+              <p style="margin-top: -7px">092.3355.800</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="head1 hide-on-mobile" style="height: 50px; line-height: 50px">
+        <div style="margin-left: 12%; width: 27.5%">
+          <div class="menu-container">
+            <!-- <i class="fas fa-bars"></i> -->
+            <div class="menu-title">
+              <p style="margin-top: -10px">&#9776; Danh mục sản phẩm</p>
+            </div>
+          </div>
+
+          <!-- Sidebar menu -->
+          <div class="sidebar">
+            <div class="menu-item">
+              Khuyến mãi gốc <span class="hot">HOT</span>
+            </div>
+
+            <div class="menu-item">
+              <span>Hoa Tươi ▸</span>
+              <div class="submenu">
+                <div>Hoa cẩm chướng</div>
+                <div>Hoa cẩm tú cầu</div>
+                <div>Hoa cát tường</div>
+                <div>Hoa đồng tiền</div>
+                <div>Hoa hồng</div>
+                <div>Hoa Hướng dương</div>
+                <div>Hoa lan</div>
+                <div>Hoa ly</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <span>Kiểu dáng ▸</span>
+              <div class="submenu">
+                <div>Giỏ hoa</div>
+                <div>Bình hoa</div>
+                <div>Bó hoa</div>
+                <div>Hoa hộp gỗ</div>
+                <div>Kệ hoa khai</div>
+                <div>Lãng hoa</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <span>Hoa sinh nhật ▸</span>
+              <div class="submenu">
+                <div>Tặng sinh nhật bạnbạn</div>
+                <div>Hoa tặng vợ</div>
+                <div>Hoa tặng xếp</div>
+                <div>Hoa tặng đồng nghiệp</div>
+                <div>Tặng người yêu</div>
+              </div>
+            </div>
+
+            <div class="menu-item">Hoa Chia Buồn</div>
+            <div class="menu-item">Hoa cảm ơn</div>
+            <div class="menu-item">Hoa khai trương</div>
+            <div class="menu-item">Hoa ngày nhà giáo</div>
+            <div class="menu-item">Hoa ngày phụ nữ</div>
+            <div class="menu-item">Hoa tình yêu</div>
+          </div>
+        </div>
+        <div style="width: 30%; gap: 15px; line-height: 50px; display: flex">
+          <div>Trang chủ</div>
+          <div>Sản phẩm</div>
+          <div>Giới thiệu</div>
+          <div>Tin tức</div>
+          <div>Liên hệ</div>
+        </div>
+        <div style="width: 25%">
+          <a href="shopping_cart.html"> Giỏ hàng 🛒</a>
+        </div>
+      </div>
+    </div>
+    <div
+      style="
+        font-family: Arial, sans-serif;
+        background-color: #fff8f0;
+        padding: 30px;
+        color: #333;
+      "
+    >
+      <h2 style="text-align: center; color: #ff6600">Thanh toán đơn hàng</h2>
+
+      <div id="order-info" style="margin-top: 20px"></div>
+
+      <div style="max-width:500px; margin:20px auto; background:white; padding:15px; border-radius:8px;">
+        <label for="ma-khuyen-mai"><b>Mã khuyến mại:</b></label>
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <input id="ma-khuyen-mai" type="text" placeholder="Nhập mã khuyến mại"
+            style="flex:1; padding:10px;">
+          <button type="button" id="btn-ap-dung-km"
+            style="margin:0; width:auto; padding:10px 18px; background-color:#ff6600;">
+            Áp dụng
+          </button>
+        </div>
+        <div id="khuyen-mai-status" style="margin-top:8px;"></div>
+      </div>
+
+      <img
+        src="../anh/qr.png"
+        alt="QR code"
+        style="display: block; margin: 30px auto; width: 200px"
+      />
+      <p style="text-align: center; font-size: 16px">
+        Quét mã để thanh toán đơn hàng
+      </p>
+
+      <button
+        id="btnXacNhan"
+        onclick="xacNhanThanhToan()"
+        style="
+          display: block;
+          margin: 25px auto;
+          padding: 12px 30px;
+          background-color: orange;
+          color: white;
+          border: none;
+          border-radius: 8px;
+          cursor: pointer;
+          font-size: 16px;
+        "
+      >
+        Xác nhận thanh toán
+      </button>
+    </div>
+
+    <script src="promo.js"></script>
+    <script>
+      // 🧾 HIỂN THỊ THÔNG TIN ĐƠN HÀNG
+      function loadOrder() {
+        const order = JSON.parse(localStorage.getItem("donHangDangCho"));
+        const orderInfo = document.getElementById("order-info");
+
+        if (!order) {
+          orderInfo.innerHTML =
+            '<p style="text-align:center; color:red;">❌ Không có đơn hàng nào cần thanh toán.</p>';
+          document.getElementById("btnXacNhan").style.display = "none";
+          return;
+        }
+
+        if (!order.khuyenMai || Number(order.tienGiamGia || 0) <= 0) {
+          const autoResult = PromoHelper.applyBestPromoToCart(order.gioHang || []);
+          order.tongTienGoc = autoResult.tongTienGoc;
+          order.tienGiamGia = autoResult.tienGiamGia;
+          order.tongTien = autoResult.tongTien;
+          order.khuyenMai = autoResult.khuyenMai;
+          localStorage.setItem("donHangDangCho", JSON.stringify(order));
+
+          let orders = JSON.parse(localStorage.getItem("orders")) || [];
+          const orderIndex = orders.findIndex(
+            (item) => item && item.maDonHang === order.maDonHang
+          );
+          if (orderIndex !== -1) {
+            orders[orderIndex] = order;
+            localStorage.setItem("orders", JSON.stringify(orders));
+          }
+        }
+
+        let html = `
+      <div style="margin-bottom: 20px;">
+        <h3>👤 Khách hàng: ${order.khachHang?.hoTen || "Không có"}</h3>
+        <p>🏠 Địa chỉ: ${order.khachHang?.diaChi || "Không có"}</p>
+        <p>📞 SĐT: ${order.khachHang?.soDienThoai || "Không có"}</p>
+      </div>
+
+      <table style="width:100%; border-collapse: collapse; margin-top: 10px;">
+        <tr style="background-color: #ffedcc;">
+          <th style="border:1px solid #ccc; padding:8px;">Mã SP</th>
+          <th style="border:1px solid #ccc; padding:8px;">Tên sản phẩm</th>
+          <th style="border:1px solid #ccc; padding:8px;">Số lượng</th>
+          <th style="border:1px solid #ccc; padding:8px;">Đơn giá</th>
+          <th style="border:1px solid #ccc; padding:8px;">Thành tiền</th>
+        </tr>
+        ${(order.gioHang || [])
+          .map(
+            (sp, i) => `
+          <tr style="background-color: ${i % 2 === 0 ? "#fff" : "#f9f9f9"};">
+            <td style="border:1px solid #ccc; padding:8px;">${
+              sp.maSanPham ||
+              sp.maHoa ||
+              (sp.id ? "H" + String(sp.id).padStart(3, "0") : "Không có mã")
+            }</td>
+            <td style="border:1px solid #ccc; padding:8px;">${sp.name}</td>
+            <td style="border:1px solid #ccc; padding:8px;">${sp.quantity}</td>
+            <td style="border:1px solid #ccc; padding:8px;">${Number(
+              sp.price
+            ).toLocaleString()} VND</td>
+            <td style="border:1px solid #ccc; padding:8px;">${(
+              sp.price * sp.quantity
+            ).toLocaleString()} VND</td>
+          </tr>`
+          )
+          .join("")}
+      </table>
+
+      <h3 style="text-align:right; margin-top:15px;">
+        Tạm tính: ${Number(order.tongTienGoc || order.tongTien).toLocaleString()} VND
+      </h3>
+      ${
+        Number(order.tienGiamGia || 0) > 0
+          ? `<h3 style="text-align:right; color:#188038;">
+              Giảm giá (${order.khuyenMai?.maKM || ""}): -${Number(order.tienGiamGia).toLocaleString()} VND
+            </h3>`
+          : ""
+      }
+      <h3 style="text-align:right; margin-top:15px; color:#d9534f;">
+        💰 Tổng thanh toán: ${Number(order.tongTien).toLocaleString()} VND
+      </h3>
+    `;
+        orderInfo.innerHTML = html;
+
+        if (order.khuyenMai?.maKM) {
+          document.getElementById("ma-khuyen-mai").value = order.khuyenMai.maKM;
+        }
+      }
+
+      function apDungKhuyenMai() {
+        const order = JSON.parse(localStorage.getItem("donHangDangCho"));
+        if (!order) return;
+
+        const maKM = document.getElementById("ma-khuyen-mai").value.trim();
+        const result = maKM
+          ? PromoHelper.applyPromoToCart(maKM, order.gioHang || [])
+          : PromoHelper.applyBestPromoToCart(order.gioHang || []);
+        const status = document.getElementById("khuyen-mai-status");
+
+        if (maKM && !result.khuyenMai) {
+          status.innerHTML =
+            '<span style="color:#d93025;">Mã không hợp lệ, không áp dụng được hoặc chưa có sản phẩm phù hợp.</span>';
+        } else if (maKM) {
+          status.innerHTML =
+            '<span style="color:#188038;">✓ Đã áp dụng mã ' +
+            result.khuyenMai.maKM + ': giảm ' +
+            result.tienGiamGia.toLocaleString() + " VND.</span>";
+        } else if (result.khuyenMai) {
+          status.innerHTML =
+            '<span style="color:#188038;">✓ Tự động áp dụng khuyến mại ' +
+            result.khuyenMai.maKM + ': giảm ' +
+            result.tienGiamGia.toLocaleString() + " VND.</span>";
+        } else {
+          status.innerHTML = "";
+        }
+
+        order.tongTienGoc = result.tongTienGoc;
+        order.tienGiamGia = result.tienGiamGia;
+        order.tongTien = result.tongTien;
+        order.khuyenMai = result.khuyenMai;
+
+        localStorage.setItem("donHangDangCho", JSON.stringify(order));
+
+        let orders = JSON.parse(localStorage.getItem("orders")) || [];
+        const index = orders.findIndex((item) => item && item.maDonHang === order.maDonHang);
+        if (index !== -1) {
+          orders[index] = order;
+          localStorage.setItem("orders", JSON.stringify(orders));
+        }
+
+        loadOrder();
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        document
+          .getElementById("btn-ap-dung-km")
+          .addEventListener("click", apDungKhuyenMai);
+      });
+
+      // 💳 XÁC NHẬN THANH TOÁN
+      function xacNhanThanhToan() {
+        const order = JSON.parse(localStorage.getItem("donHangDangCho"));
+        if (!order) {
+          alert("Không có đơn hàng nào để thanh toán.");
+          return;
+        }
+
+        // Nếu chưa có mã đơn hàng thì tạo mới
+        if (!order.maDonHang) {
+          order.maDonHang = "DH" + Date.now();
+        }
+
+        order.trangThai = "Đã thanh toán";
+
+        // Lưu vào danh sách đơn hàng
+        let orders = JSON.parse(localStorage.getItem("orders")) || [];
+        const index = orders.findIndex(
+          (o) => o && o.maDonHang === order.maDonHang
+        );
+
+        if (index !== -1) {
+          orders[index] = order;
+        } else {
+          orders.push(order);
+        }
+
+        localStorage.setItem("orders", JSON.stringify(orders));
+        localStorage.removeItem("donHangDangCho");
+        localStorage.removeItem("cart");
+
+        // Lưu đơn hàng vừa thanh toán để donhang.html hiển thị
+        localStorage.setItem("donHangVuaThanhToan", JSON.stringify(order));
+
+        alert("✅ Thanh toán thành công!");
+        window.location.href = "donhang.html";
+      }
+
+      window.addEventListener("DOMContentLoaded", loadOrder);
+    </script>
+  </body>
+</html>

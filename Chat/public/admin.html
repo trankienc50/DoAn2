@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chat quản trị</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body data-role="admin">
+    <div class="chat-container">
+      <div class="chat-header">
+        <span>Chat Chủ Shop Hoa</span>
+      </div>
+      <div class="chat-layout">
+        <section class="chat-main">
+          <div id="active-conversation" class="active-conversation">Chọn khách hàng để xem hội thoại</div>
+          <ul id="messages"></ul>
+          <div id="chat-status" class="chat-status" hidden></div>
+          <form id="chat-form" class="chat-input">
+        <input
+          id="msg"
+          autocomplete="off"
+          maxlength="1000"
+          required
+          placeholder="Nhập tin nhắn..."
+        />
+        <button type="submit">Gửi</button>
+          </form>
+        </section>
+      </div>
+    </div>
+    <script src="chat.js"></script>
+  </body>
+</html>

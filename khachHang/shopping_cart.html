@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cart</title>
+     <link rel="stylesheet" href="..//CSS/screen1.css" />
+    <link rel="stylesheet" href="../CSS/screen2.css" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: center;
+      }
+      .card {
+        text-align: center;
+      }
+      .card img {
+        width: 80px;
+        height: 80px;
+      }
+      .card button {
+        margin: 0 5px;
+      }
+    </style>
+  </head>
+  <body style="background-color: antiquewhite">
+    <div>
+      <div style="background-color: white">
+        <div class="head1">
+          <div style="width: 50%" class="a">
+            <a href="main_screen1.html"
+              >Tiệm hoa Xuân Thành - Uy tín - Chuyên nghiệp - Phục vụ 24/7</a
+            >
+          </div>
+          <div style="width: 10%"></div>
+          <div style="width: 30%" class="head1 hide-on-mobile">
+            <div>
+              <div class="menu-login">
+                <div class="menu-button">Tài khoản</div>
+                <ul class="dropdown">
+                  <li><a href="doiMK.html">Đổi mật khẩu</a></li>
+                  <li><a href="Login.html">Đăng xuất</a></li>
+                </ul>
+              </div>
+            </div>
+            <div>Sản phẩm</div>
+            <div><a href="../admin/html/mainPage.html">Hệ thống cửa hàng</a></div>
+          </div>
+        </div>
+        <div class="head2" style="background-color: white">
+          <div>
+            <img src="../anh/shopXuanThanh.png" alt="" />
+          </div>
+          <div class="search-box" style="margin-top: 15px">
+            
+            <input type="text" placeholder="Tìm kiếm sản phẩm..." />
+            
+          </div>
+          <div style="width: 20px"></div>
+          <div class="DienThoai">
+            <div><img src="../anh/dienthoai.png" alt="" /></div>
+            <div>
+              <p>Gọi Điện</p>
+              <p style="margin-top: -7px">092.3355.800</p>
+            </div>
+          </div>
+          <div class="DienThoai">
+            <div><img src="../anh/dienthoai.png" alt="" /></div>
+            <div>
+              <p>Liên hệ zalo</p>
+              <p style="margin-top: -7px">092.3355.800</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="head1 hide-on-mobile" style="height: 50px; line-height: 50px">
+        <div style="margin-left: 12%; width: 27.5%">
+          <div class="menu-container">
+            <!-- <i class="fas fa-bars"></i> -->
+            <div class="menu-title">
+              <p style="margin-top: -10px">&#9776; Danh mục sản phẩm</p>
+            </div>
+          </div>
+
+          <!-- Sidebar menu -->
+          <div class="sidebar">
+            <div class="menu-item">
+              Khuyến mãi gốc <span class="hot">HOT</span>
+            </div>
+
+            <div class="menu-item">
+              <span>Hoa Tươi ▸</span>
+              <div class="submenu">
+                <div>Hoa cẩm chướng</div>
+                <div>Hoa cẩm tú cầu</div>
+                <div>Hoa cát tường</div>
+                <div>Hoa đồng tiền</div>
+                <div>Hoa hồng</div>
+                <div>Hoa Hướng dương</div>
+                <div>Hoa lan</div>
+                <div>Hoa ly</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <span>Kiểu dáng ▸</span>
+              <div class="submenu">
+                <div>Giỏ hoa</div>
+                <div>Bình hoa</div>
+                <div>Bó hoa</div>
+                <div>Hoa hộp gỗ</div>
+                <div>Kệ hoa khai</div>
+                <div>Lãng hoa</div>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <span>Hoa sinh nhật ▸</span>
+              <div class="submenu">
+                <div>Tặng sinh nhật bạnbạn</div>
+                <div>Hoa tặng vợ</div>
+                <div>Hoa tặng xếp</div>
+                <div>Hoa tặng đồng nghiệp</div>
+                <div>Tặng người yêu</div>
+              </div>
+            </div>
+
+            <div class="menu-item">Hoa Chia Buồn</div>
+            <div class="menu-item">Hoa cảm ơn</div>
+            <div class="menu-item">Hoa khai trương</div>
+            <div class="menu-item">Hoa ngày nhà giáo</div>
+            <div class="menu-item">Hoa ngày phụ nữ</div>
+            <div class="menu-item">Hoa tình yêu</div>
+          </div>
+        </div>
+        <div style="width: 30%; gap: 15px; line-height: 50px; display: flex">
+          <div>Trang chủ</div>
+          <div>Sản phẩm</div>
+          <div>Giới thiệu</div>
+          <div>Tin tức</div>
+          <div>Liên hệ</div>
+        </div>
+        <div style="width: 25%">
+          <a href="shopping_cart.html"> Giỏ hàng 🛒</a>
+        </div>
+      </div>
+    </div>
+    <div style="margin: 0 12%; background-color: white; padding: 20px;" class="card">
+    <h1>Giỏ hàng của bạn</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Ảnh</th>
+          <th>Tên sản phẩm</th>
+          <th>Giá</th>
+          <th>Số lượng</th>
+          <th>Thành tiền</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+
+    <h2 id="total"></h2>
+
+    <br />
+    <button id="btn-dat-hang" style="background-color: #ff6600; color: white; width: 150px; height: 40px; border-radius: 10px;"><b>Đặt hàng</b></button>
+    <a href="donhang.html">
+      <button style="background-color: blue; color: white; width: 150px; height: 40px; border-radius: 10px;">
+        <b>Xem đơn hàng</b>
+      </button>
+    </a>
+  </div>
+
+  <script>
+  // 👉 Hàm thêm vào giỏ hàng (có mã sản phẩm)
+  function addToCart(maSanPham, name, price, image) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    // Kiểm tra xem sản phẩm đã có trong giỏ chưa
+    let existingIndex = cart.findIndex(item => item.maSanPham === maSanPham);
+
+    if (existingIndex !== -1) {
+      cart[existingIndex].quantity += 1;
+    } else {
+      cart.push({ maSanPham, name, price, image, quantity: 1 });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert("✅ Đã thêm sản phẩm vào giỏ hàng!");
+    loadCart();
+  }
+
+  // 👉 Hiển thị giỏ hàng
+  function loadCart() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cartItems = document.getElementById("cart-items");
+    cartItems.innerHTML = "";
+    let total = 0;
+
+    if (cart.length === 0) {
+      cartItems.innerHTML = `<tr><td colspan="7">🛒 Giỏ hàng trống</td></tr>`;
+      document.getElementById("total").textContent = "";
+      return;
+    }
+
+    cart.forEach((item, index) => {
+      let row = document.createElement("tr");
+      row.innerHTML = `
+        
+        <td><img src="${item.image}" alt="${item.name}" width="60"></td>
+        <td>${item.name}</td>
+        <td>${item.price.toLocaleString()} VND</td>
+        <td>
+          <button onclick="changeQuantity(${index}, -1)">-</button>
+          ${item.quantity}
+          <button onclick="changeQuantity(${index}, 1)">+</button>
+        </td>
+        <td>${(item.price * item.quantity).toLocaleString()} VND</td>
+        <td><button onclick="removeItem(${index})">Xóa</button></td>
+      `;
+      cartItems.appendChild(row);
+      total += item.price * item.quantity;
+    });
+
+    document.getElementById("total").textContent =
+      "💰 Tổng cộng: " + total.toLocaleString() + " VND";
+  }
+
+  // 👉 Thay đổi số lượng
+  function changeQuantity(index, amount) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart[index].quantity += amount;
+    if (cart[index].quantity <= 0) cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadCart();
+  }
+
+  // 👉 Xóa sản phẩm
+  function removeItem(index) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadCart();
+  }
+
+  // 👉 Khi bấm nút Đặt hàng
+  document.addEventListener("DOMContentLoaded", function () {
+    const datHangBtn = document.getElementById("btn-dat-hang");
+
+    datHangBtn.addEventListener("click", function () {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      if (cart.length === 0) {
+        alert("❗ Giỏ hàng trống! Hãy thêm sản phẩm trước khi đặt hàng.");
+        return;
+      }
+
+      // Lưu giỏ hàng và chuyển sang trang nhập thông tin khách hàng
+      localStorage.setItem("cart", JSON.stringify(cart));
+      window.location.href = "ThongTinKH.html";
+    });
+
+    loadCart();
+  });
+</script>
+
+
+    </div>
+    <div><div class="c">
+        <img src="../anh/late1.png" alt="" />
+        <img src="../anh/late2.png" alt="" />
+        <img src="../anh/late3.png" alt="" />
+      </div>
+    <div style="background-color: white;height: 50px;"></div>
+    <div style="background-color: white">
+      <div class="last">
+        <div>
+          <b>Giới thiệu </b>
+          <p><a href="#">Về chúng tôi</a></p>
+          <p><a href="#">Hợp tác với chúng tôi</a></p>
+          <p><a href="#">Cơ hội nghề nghiệp</a></p>
+          <p><a href="#">Quy chế sàn giao dịch</a></p>
+          <p><a href="#">Các khuyến mãi đã bán</a></p>
+          <p><a href="#">Blog News</a></p>
+        </div>
+        <div>
+          <b>Chính sách công ty</b>
+          <p><a href="#">Hình thức đặt hàng</a></p>
+          <p><a href="#">Hình thức thanh toán</a></p>
+          <p><a href="#">Top10shophoa.com</a></p>
+          <p><a href="#">Phương thức vận chuyển</a></p>
+          <p><a href="#">Chính sách đổi trả hàng</a></p>
+          <p><a href="#">Hướng dẫn sử dụng</a></p>
+        </div>
+
+        <div class="item-b">
+          <b>Hotline liên hệ</b>
+
+          <div class="last-d">
+            <div><img src="../anh/DienThoai_last.png" alt="" /></div>
+            <div>
+              <b>092.3355.800</b>
+              <p>(Tất cả các ngày trong tuần)</p>
+            </div>
+          </div>
+          <br />
+          <b>Kết nối với chúng tôi</b>
+          <div><img src="../anh/last_KetNoi.png" alt="" /></div>
+          <br />
+          <b>Chứng nhận</b>
+
+          <div><img src="../anh/ChungNhan_Last.png" alt="" /></div>
+        </div>
+        <div class="item-c">
+          <b>Hệ thống hoa Xuân Thành</b>
+          <p>
+            <b>Hoa tươi Xuân Thành</b>
+            <span style="line-height: 25px;"
+              >là cửa hàng hoa chuyên cung cấp dịch vụ hoa tươi và điện hoa
+              online trên toàn quốc. Cửa hàng được thành lập tháng 10 năm 2015
+              và hoạt động cung cấp hoa gần 6 năm liên tiếp. Cửa hàng cung cấp
+              các dịch vụ khác nhau đáp ứng nhu cầu, mong muốn khác nhau của
+              người tiêu dùng. Về dịch vụ cung cấp sản phẩm hoa như hoa khai
+              trương, hoa sinh nhật, hoa tình yêu, hoa tang lễ… Ngoài ra, cửa
+              hàng còn cung cấp sản phẩm bánh sinh nhật, giỏ trái cây…</span
+            ></p>
+            <span></span>
+          </p>
+        </div></div>
+  </body>
+</html>
